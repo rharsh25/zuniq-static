@@ -5,6 +5,7 @@ import ProductCard from "@/components/ProductCard";
 import Button from "@/components/ui/Button";
 import Card from "@/components/ui/Card";
 import PageHero from "@/components/ui/PageHero";
+import CategoryIcon from "@/components/ui/CategoryIcon";
 import { ShieldIcon, PackageIcon, PhoneIcon } from "@/components/ui/Icons";
 
 const TRUST_POINTS = [
@@ -53,8 +54,8 @@ export default async function HomePage() {
           {categories.map((c) => (
             <Link key={c.slug} href={`/products?category=${c.slug}`} className="group">
               <Card className="flex flex-col items-center gap-3 text-center hover:-translate-y-1">
-                <span className="flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-blue-50 to-amber-50 text-3xl transition-transform duration-200 group-hover:scale-110">
-                  {c.icon}
+                <span className="flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-blue-50 to-amber-50 transition-transform duration-200 group-hover:scale-110">
+                  <CategoryIcon slug={c.slug} icon={c.icon} className="h-8 w-8 text-3xl" />
                 </span>
                 <span className="text-sm font-medium text-gray-700">
                   {c.name}
