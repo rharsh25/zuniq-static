@@ -66,7 +66,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl pb-20 pl-4 pr-20 lg:px-4">
+      <section className="mx-auto max-w-6xl px-4 pb-20">
         <div className="mb-6 flex items-end justify-between">
           <div>
             <span className="text-xs font-semibold uppercase tracking-wide text-blue-700">
