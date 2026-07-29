@@ -16,7 +16,7 @@ export default function QuantityStepper({
       >
         −
       </button>
-      <span className="w-8 text-center text-sm font-medium">{quantity}</span>
+      <span className="w-8 text-center text-sm font-medium text-gray-900">{quantity}</span>
       <button
         onClick={onIncrease}
         className="rounded-r-2xl px-3 py-2 text-lg text-gray-600 transition hover:bg-blue-50"
