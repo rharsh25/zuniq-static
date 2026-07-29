@@ -14,7 +14,7 @@ export default function CartPage() {
   if (items.length === 0) {
     return (
       <div>
-        <PageHero eyebrow="Your Order" title="Your Cart" />
+        <PageHero eyebrow="Your Order" title="Your Cart" image="/hero/cart.png" />
         <div className="mx-auto max-w-3xl px-4 py-20 text-center">
           <p className="text-lg text-gray-600">Your cart is empty.</p>
           <Button href="/products" className="mt-4">
