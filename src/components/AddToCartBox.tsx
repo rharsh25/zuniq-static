@@ -33,16 +33,16 @@ export default function AddToCartBox({ product }: { product: ProductDTO }) {
   }
 
   return (
-    <div className="flex items-center gap-3">
+    <div className="flex flex-wrap items-center gap-3">
       <QuantityStepper
         quantity={qty}
         onDecrease={() => setQty((q) => Math.max(1, q - 1))}
         onIncrease={() => setQty((q) => q + 1)}
       />
-      <Button onClick={handleAdd} disabled={outOfStock} className="flex-1">
+      <Button onClick={handleAdd} disabled={outOfStock} className="min-w-[130px] flex-1">
         {outOfStock ? "Out of Stock" : "Add to Cart"}
       </Button>
-      <Button onClick={handleBuyNow} disabled={outOfStock} variant="accent" className="flex-1">
+      <Button onClick={handleBuyNow} disabled={outOfStock} variant="accent" className="min-w-[130px] flex-1">
         Buy Now
       </Button>
     </div>
