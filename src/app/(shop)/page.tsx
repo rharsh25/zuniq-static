@@ -57,7 +57,7 @@ export default async function HomePage() {
                 <span className="flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-blue-50 to-amber-50 transition-transform duration-200 group-hover:scale-110">
                   <CategoryIcon slug={c.slug} icon={c.icon} className="h-8 w-8 text-3xl" />
                 </span>
-                <span className="text-sm font-medium text-gray-700">
+                <span className="flex min-h-10 items-center text-sm font-medium leading-tight text-gray-700">
                   {c.name}
                 </span>
               </Card>
