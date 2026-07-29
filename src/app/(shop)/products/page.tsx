@@ -71,7 +71,7 @@ function ProductsPageContent() {
         </div>
       </PageHero>
 
-      <div className="mx-auto max-w-6xl py-12 pl-4 pr-20 lg:px-4">
+      <div className="mx-auto max-w-6xl px-4 py-12">
         {products.length === 0 ? (
           <p className="text-gray-500">No products found in this category.</p>
         ) : (
